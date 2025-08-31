@@ -1,0 +1,18 @@
+[project]
+name = "py-captions"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "masioware",email = "marcioedumartinez@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ffmpeg-python (>=0.2.0,<0.3.0)",
+    "openai-whisper @ git+https://github.com/openai/whisper.git"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
